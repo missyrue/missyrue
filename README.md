@@ -6,7 +6,7 @@
 
 </div>
 
-I like building practical projects that connect software with real-world problems—from improving low-light images for OCR to monitoring network infrastructure. I work across Python, C/C++, and JavaScript, and enjoy learning by shipping projects with a team.
+I like building practical projects that connect software with real-world problems—from improving low-light images for OCR to monitoring network infrastructure. I work across Python, C/C++, and JavaScript, and enjoy learning by shipping projects .
 
 ## Featured projects
 
