@@ -2,7 +2,7 @@
 
 # Hi, I'm Aaruni Choudhary 👋
 
-**Computer Science student at PES University** · Interested in systems, AI, and computer vision
+**Computer Science student at PES University** · Interested in systems, AI, Network Security and computer vision
 
 </div>
 
